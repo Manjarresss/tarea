@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIR Fashion - Tienda de Ropa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">NOIR</div>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#products">Productos</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <button class="cart-icon" onclick="toggleCart()">🛒</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Estilo Único</h1>
+                <p>Descubre la moda que define tu personalidad</p>
+                <button class="cta-button" onclick="scrollToProducts()">Ver Colección</button>
+            </div>
+        </section>
+
+        <section id="products" class="products">
+            <h2 class="section-title">Nuestra Colección</h2>
+            <div class="product-grid">
+                <div class="product-card" onclick="viewProduct(1)">
+                    <div class="product-image">👕</div>
+                    <div class="product-info">
+                        <h3>Camiseta Premium</h3>
+                        <div class="product-price">$45.000</div>
+                        <div class="product-colors">
+                            <div class="color-dot" style="background: #000"></div>
+                            <div class="color-dot" style="background: #fff"></div>
+                            <div class="color-dot" style="background: #ff6b6b"></div>
+                        </div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-card" onclick="viewProduct(2)">
+                    <div class="product-image">👖</div>
+                    <div class="product-info">
+                        <h3>Jeans Skinny</h3>
+                        <div class="product-price">$85.000</div>
+                        <div class="product-colors">
+                            <div class="color-dot" style="background: #1a1a1a"></div>
+                            <div class="color-dot" style="background: #4169e1"></div>
+                            <div class="color-dot" style="background: #708090"></div>
+                        </div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-card" onclick="viewProduct(3)">
+                    <div class="product-image">👗</div>
+                    <div class="product-info">
+                        <h3>Vestido Elegante</h3>
+                        <div class="product-price">$120.000</div>
+                        <div class="product-colors">
+                            <div class="color-dot" style="background: #000"></div>
+                            <div class="color-dot" style="background: #800080"></div>
+                            <div class="color-dot" style="background: #8b0000"></div>
+                        </div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-card" onclick="viewProduct(4)">
+                    <div class="product-image">🧥</div>
+                    <div class="product-info">
+                        <h3>Chaqueta de Cuero</h3>
+                        <div class="product-price">$200.000</div>
+                        <div class="product-colors">
+                            <div class="color-dot" style="background: #000"></div>
+                            <div class="color-dot" style="background: #8b4513"></div>
+                        </div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-card" onclick="viewProduct(5)">
+                    <div class="product-image">👟</div>
+                    <div class="product-info">
+                        <h3>Sneakers Urban</h3>
+                        <div class="product-price">$150.000</div>
+                        <div class="product-colors">
+                            <div class="color-dot" style="background: #000"></div>
+                            <div class="color-dot" style="background: #fff"></div>
+                            <div class="color-dot" style="background: #ff6b6b"></div>
+                        </div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+
+                <div class="product-card" onclick="viewProduct(6)">
+                    <div class="product-image">🧢</div>
+                    <div class="product-info">
+                        <h3>Gorra Snapback</h3>
+                        <div class="product-price">$35.000</div>
+                        <div class="product-colors">
+                            <div class="color-dot" style="background: #000"></div>
+                            <div class="color-dot" style="background: #ff6b6b"></div>
+                            <div class="color-dot" style="background: #4ecdc4"></div>
+                        </div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="about-content">
+                <h2>Sobre Nosotros</h2>
+                <p>NOIR Fashion es más que una tienda de ropa, somos una expresión de estilo y personalidad. Desde 2020, hemos estado comprometidos con ofrecer prendas de alta calidad que reflejen las últimas tendencias de la moda urbana. Nuestra pasión por el diseño y la atención al detalle nos distingue en cada pieza que seleccionamos para ti.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>📍 Ubicación</h3>
+                    <p>Bogotá, Colombia<br>Zona Rosa</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📞 Teléfono</h3>
+                    <p>+57 300 123 4567</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📧 Email</h3>
+                    <p>info@noirfashion.com</p>
+                </div>
+                <div class="contact-item">
+                    <h3>🕐 Horarios</h3>
+                    <p>Lun - Sáb: 9:00 AM - 8:00 PM<br>Dom: 10:00 AM - 6:00 PM</p>
+                </div>
+                <button class="whatsapp-btn" onclick="openWhatsApp()">
+                    💬 Chat por WhatsApp
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 NOIR Fashion. Todos los derechos reservados.</p>
+        <p>Diseñado con 💙 para el estilo urbano</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        function scrollToProducts() {
+            document.getElementById('products').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        // Cart functionality
+        let cart = [];
+        
+        function toggleCart() {
+            alert(`Carrito actual: ${cart.length} items\n${cart.join('\n')}`);
+        }
+
+        function viewProduct(id) {
+            const products = {
+                1: { name: "Camiseta Premium", price: "$45.000" },
+                2: { name: "Jeans Skinny", price: "$85.000" },
+                3: { name: "Vestido Elegante", price: "$120.000" },
+                4: { name: "Chaqueta de Cuero", price: "$200.000" },
+                5: { name: "Sneakers Urban", price: "$150.000" },
+                6: { name: "Gorra Snapback", price: "$35.000" }
+            };
+            
+            const product = products[id];
+            alert(`${product.name}\nPrecio: ${product.price}\n\n¿Te gusta? ¡Agrégalo al carrito!`);
+        }
+
+        // Add to cart functionality
+        document.querySelectorAll('.add-to-cart').forEach((btn, index) => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const productCard = this.closest('.product-card');
+                const productName = productCard.querySelector('h3').textContent;
+                
+                cart.push(productName);
+                
+                // Visual feedback
+                this.style.background = 'linear-gradient(45deg, #4ecdc4, #ff6b6b)';
+                this.textContent = '¡Agregado!';
+                
+                setTimeout(() => {
+                    this.style.background = 'transparent';
+                    this.textContent = 'Añadir al Carrito';
+                }, 1500);
+            });
+        });
+
+        function openWhatsApp() {
+            const message = encodeURIComponent("¡Hola! Estoy interesado en sus productos de NOIR Fashion. ¿Podrían ayudarme?");
+            window.open(`https://wa.me/573001234567?text=${message}`, '_blank');
+        }
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('.nav-links a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe product cards
+        document.querySelectorAll('.product-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'all 0.6s ease';
+            observer.observe(card);
+        });
+
+        // Add parallax effect to hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Dynamic background particles
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.style.position = 'fixed';
+            particle.style.width = '4px';
+            particle.style.height = '4px';
+            particle.style.background = 'rgba(255, 107, 107, 0.6)';
+            particle.style.borderRadius = '50%';
+            particle.style.pointerEvents = 'none';
+            particle.style.zIndex = '-1';
+            particle.style.left = Math.random() * window.innerWidth + 'px';
+            particle.style.top = '-10px';
+            
+            document.body.appendChild(particle);
+            
+            const duration = Math.random() * 3000 + 2000;
+            const animation = particle.animate([
+                { transform: 'translateY(0px) rotate(0deg)', opacity: 1 },
+                { transform: `translateY(${window.innerHeight + 100}px) rotate(360deg)`, opacity: 0 }
+            ], duration);
+            
+            animation.onfinish = () => particle.remove();
+        }
+
+        // Create particles occasionally
+        setInterval(createParticle, 2000);
+    </script>
+</body>
+</html>
